@@ -14,7 +14,7 @@ title: Home
 <section class="band reveal" id="about">
   <div class="band-inner">
     <h2>About</h2>
-    <p class="about-intro">[Opening paragraph — the big-picture summary of who you are and what drives you]</p>
+    <p class="about-intro">I'm doing a Master's in Telecommunications and Computer Engineering. Away from that, I'm usually playing guitar, watching a film or reading. Step on a pedal to find out more.</p>
 
     <div class="about-grid">
       {% assign sorted_about = site.about | sort: "order" %}
@@ -52,11 +52,10 @@ title: Home
 <section class="band contact reveal" id="contact">
   <div class="band-inner contact-inner">
     <h2>Get in touch</h2>
-    <ul>
-      <li><a href="mailto:you@example.com">Email</a></li>
-      <li><a href="https://github.com/yourusername">GitHub</a></li>
-      <li><a href="https://linkedin.com/in/yourusername">LinkedIn</a></li>
-      <li><a href="{{ '/assets/resume.pdf' | relative_url }}">Download Resume (PDF)</a></li>
-    </ul>
+      <ul>
+        <li><a href="mailto:ataidejose221@gmail.com">Email</a></li>
+        <li><a href="https://github.com/J0s3221">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/jos%C3%A9-ataide-oliveira">LinkedIn</a></li>
+      </ul>
   </div>
 </section>
