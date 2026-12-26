@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -26 220 252" preserveAspectRatio="none">
+  <!-- a jagged electric current running from the input to the output -->
+  <g fill="none" stroke-linejoin="miter" stroke-miterlimit="8">
+    <path d="M-10 62 42 40 58 74 112 34 128 72 176 42 230 60" stroke="#8C3934" stroke-width="9"/>
+    <path d="M-10 152 38 134 60 170 106 130 134 168 180 136 230 154" stroke="#8C3934" stroke-width="13"/>
+    <path d="M-10 186 38 170 60 204 106 166 134 202 180 172 230 188" stroke="#7A3330" stroke-width="7"/>
+  </g>
+  <path d="M-10 92 50 74 62 98 118 66 134 94 230 88V112L124 126 112 102 52 134 40 108-10 116z" fill="#2B1512" transform="translate(3 6)"/>
+  <path d="M-10 92 50 74 62 98 118 66 134 94 230 88V112L124 126 112 102 52 134 40 108-10 116z" fill="#F0B347"/>
+  <path d="M-10 101 47 88 58 111 113 81 128 107 230 98" fill="none" stroke="#FFE9B0" stroke-width="4"/>
+</svg>

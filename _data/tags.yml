@@ -1,0 +1,8 @@
+# One color per tag, the same on every project.
+# Colors are the pedal colors: green, blue, red, purple, orange, yellow, cream, black.
+Telecom: blue
+Electronics: yellow
+Embedded: green
+Code: purple
+IoT: orange
+Research: red

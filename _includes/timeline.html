@@ -1,14 +1,23 @@
-<ol class="timeline">
+<ol class="stages">
   {% for item in site.data.education %}
-  <li class="timeline-item{% if item.current %} is-current{% endif %}" tabindex="0">
-    <span class="timeline-dot" aria-hidden="true"></span>
-    <div class="timeline-card">
-      <span class="timeline-period">{{ item.period }}</span>
-      <h3>{{ item.level }}</h3>
-      <p class="timeline-institution">{{ item.institution }}</p>
-      <div class="timeline-more">
-        <div><p>{{ item.details }}</p></div>
+  {% assign points = item.constellation | default: 4 %}
+  <li class="stage{% if item.current %} is-current{% endif %}">
+    <div class="scope" tabindex="0" role="img" aria-label="Signal constellation with {{ points }} points">
+      <canvas data-points="{{ points }}"></canvas>
+      <span class="scope-lamp" aria-hidden="true"></span>
+      <span class="scope-read" aria-hidden="true">{% case points %}{% when 2 %}BPSK{% when 4 %}QPSK{% else %}{{ points }}-QAM{% endcase %}</span>
+      <span class="scope-read right" aria-hidden="true">{% case points %}{% when 2 %}1 bit{% when 4 %}2 bits{% when 16 %}4 bits{% when 64 %}6 bits{% when 256 %}8 bits{% endcase %}/symbol</span>
+    </div>
+    <div class="stage-text">
+      <span class="stage-period">{{ item.period }}</span>
+      <h2>{{ item.level }}</h2>
+      <div class="stage-place">
+        {% if item.logo %}<img class="stage-logo{% if item.logo_dark %} on-light{% endif %}" src="{{ item.logo | relative_url }}" alt="">{% endif %}
+        {% if item.logo_dark %}<img class="stage-logo on-dark" src="{{ item.logo_dark | relative_url }}" alt="">{% endif %}
+        <span>{{ item.institution }}{% if item.note %} <small>({{ item.note }})</small>{% endif %}</span>
       </div>
+      {% if item.details %}<p>{{ item.details }}</p>{% endif %}
+      {% if item.document %}<p><a class="stage-proof" href="{{ item.document | relative_url }}">Diploma (PDF)</a></p>{% endif %}
     </div>
   </li>
   {% endfor %}

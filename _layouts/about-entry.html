@@ -1,10 +1,11 @@
 ---
 layout: default
 ---
-<article class="about-entry band">
+<article class="about-entry band{% if page.wide %} is-wide{% endif %}">
   <div class="band-inner">
     <a href="{{ '/#about' | relative_url }}" class="back-link">&larr; About</a>
     <h1>{{ page.title }}</h1>
+    {% if page.sticker %}<img class="page-sticker" src="{{ page.sticker | relative_url }}" alt="">{% endif %}
     <div class="entry-content">
       {{ content }}
     </div>

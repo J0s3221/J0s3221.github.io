@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<article class="project about-entry band">
+  <div class="band-inner">
+    <a href="{{ '/projects/' | relative_url }}" class="back-link">&larr; Projects</a>
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.intro | default: page.summary }}</p>
+    {% include tags.html tags=page.tags %}
+
+    <section class="datasheet" aria-label="Datasheet">
+      <dl class="specs">
+        {% if page.period %}<div><dt>Built</dt><dd>{{ page.period }}</dd></div>{% endif %}
+        {% for spec in page.specs %}<div><dt>{{ spec[0] }}</dt><dd>{{ spec[1] }}</dd></div>
+        {% endfor %}
+        {% if page.role %}<div><dt>My part</dt><dd>{{ page.role }}</dd></div>{% endif %}
+        {% if page.repo %}<div><dt>Code</dt><dd><a href="{{ page.repo }}">GitHub</a></dd></div>{% endif %}
+        {% if page.demo %}<div><dt>Demo</dt><dd><a href="{{ page.demo }}">Try it</a></dd></div>{% endif %}
+      </dl>
+      {% if page.diagram %}
+      <div class="blocks">
+        {% for row in page.diagram %}
+        <div class="block-row row--{{ row.color | default: 'orange' }}">
+          <span class="block-label">{{ row.label }}</span>
+          <ol>{% for block in row.path %}<li>{{ block }}</li>{% endfor %}</ol>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </section>
+
+    {% if page.image %}{% include print.html src=page.image alt=page.image_alt %}{% endif %}
+    <div class="entry-content">
+      {{ content }}
+    </div>
+  </div>
+</article>

@@ -1,0 +1,9 @@
+# The Certifications section appears by itself once there is an entry here. Newest first.
+# To add one: copy the lines below, remove the "# " in front, and fill them in.
+#
+# - title: "Name of the certificate"
+#   issuer: "Who gave it"
+#   date: 2027-03-15
+#   tags: [Telecom]
+#   document: /assets/documents/my-certificate.pdf    # a PDF, or use link: for a verification page
+#   in_progress: true                                 # only while you're still doing it

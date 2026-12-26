@@ -5,6 +5,7 @@ pedal: red
 font: marker
 cols: 1
 rows: 2
+artwork: /assets/images/pedals/current.svg
 order: 4
 ---
 [Full writeup.]

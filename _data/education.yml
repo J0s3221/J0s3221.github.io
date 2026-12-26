@@ -1,15 +1,26 @@
+# One entry per degree, oldest first.
+# constellation: number of points on the screen (2, 4, 16, 64 or 256)
+# Optional: details (a line or two), document (diploma PDF in assets/documents/),
+#           logo and logo_dark (official files in assets/images/logos/)
+
 - level: "High School"
-  institution: "[School name]"
-  period: "[Start] – [End]"
-  details: "[Focus area, notable projects or achievements, anything that shaped the path to engineering.]"
+  constellation: 2
+  institution: "Escola Secundária de Miraflores"
+  note: "now Escola Secundária Professor Santana Castilho"
+  period: "2018 – 2021"
+  # logo: /assets/images/logos/santana-castilho.png
 
 - level: "Bachelor's in Telecommunications and Computer Engineering"
-  institution: "[University name]"
-  period: "[Start] – [End]"
-  details: "[Key areas of study, thesis or final project, relevant coursework.]"
+  constellation: 16
+  institution: "Instituto Superior Técnico, Universidade de Lisboa"
+  period: "2021 – 2025"
+  # logo: /assets/images/logos/tecnico.svg
+  # logo_dark: /assets/images/logos/tecnico-white.svg
 
 - level: "Master's in Telecommunications and Computer Engineering"
-  institution: "[University name]"
-  period: "[Start] – Present"
+  constellation: 64
+  institution: "Instituto Superior Técnico, Universidade de Lisboa"
+  period: "2025 – present"
   current: true
-  details: "[Specialization, current research or thesis topic, courses you're taking now.]"
+  # logo: /assets/images/logos/tecnico.svg
+  # logo_dark: /assets/images/logos/tecnico-white.svg

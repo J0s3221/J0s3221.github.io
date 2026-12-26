@@ -1,0 +1,31 @@
+---
+layout: default
+title: Projects
+---
+<section class="wire-page">
+  <div class="wire-inner">
+    <h1>Projects</h1>
+    <p class="wire-lead">Newest first. Follow the cable down.</p>
+
+    <ol class="wire">
+      {% assign sorted_projects = site.projects | sort: "finished" | reverse %}
+      {% for project in sorted_projects %}
+      <li class="stop pedal--{{ project.color | default: 'cream' }}">
+        <a href="{{ project.url | relative_url }}">
+          <div class="stop-text">
+            <span class="stop-date">{{ project.period }}</span>
+            <h2>{{ project.title }}</h2>
+            <p>{{ project.summary }}</p>
+            {% include tags.html tags=project.tags %}
+          </div>
+          <div class="preview">
+            {% if project.image %}{% include print.html src=project.image alt=project.image_alt color=project.color %}{% endif %}
+            <p>{{ project.description | default: project.summary }}</p>
+            <span class="go">Open project &rarr;</span>
+          </div>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

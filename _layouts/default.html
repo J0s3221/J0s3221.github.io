@@ -28,7 +28,7 @@
       <div class="nav-links">
         <a href="{{ '/#about' | relative_url }}">About</a>
         <a href="{{ '/projects/' | relative_url }}">Projects</a>
-        <a href="{{ '/#contact' | relative_url }}">Contact</a>
+        <a href="#contact">Contact</a>
       </div>
       <div class="nav-controls">
         <button id="lang-toggle" class="lang-toggle" type="button">PT</button>
@@ -49,13 +49,14 @@
     {{ content }}
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; {{ 'now' | date: "%Y" }} José Oliveira</p>
-  </footer>
+  {% include amp.html %}
 
-  <script src="{{ '/assets/js/lang-toggle.js' | relative_url }}"></script>
   <script src="{{ '/assets/js/reveal.js' | relative_url }}"></script>
   <script src="{{ '/assets/js/lang-toggle.js' | relative_url }}"></script>
   <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/cables.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/pedal-chain.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/projects-wire.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/constellations.js' | relative_url }}"></script>
 </body>
 </html>
