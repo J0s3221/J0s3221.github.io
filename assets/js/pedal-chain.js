@@ -227,7 +227,7 @@
   function power() {
     const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
     const board = grid.getBoundingClientRect();
-    const boardSeen = calm || atEnd || board.top + board.height * 0.15 < window.innerHeight * 0.68;
+    const boardSeen = calm || atEnd || board.top + board.height * 0.15 < window.innerHeight * 0.85;
     const ampSeen = calm || atEnd || (amp && amp.getBoundingClientRect().top < window.innerHeight * 0.85);
     let delay = 0;
 

@@ -3,11 +3,22 @@ layout: default
 title: Home
 ---
 
-<section class="hero">
-  <h1>Hi, I'm José Oliveira</h1>
-  <p class="role">Telecommunications & Computer Engineer</p>
-  <div class="signal-divider" aria-hidden="true">
-    <svg viewBox="0 0 160 20"><polyline points="0,10 40,10 48,3 56,17 64,10 160,10" /></svg>
+<section class="hero scope-banner">
+  <canvas data-message="JOSE" aria-hidden="true"></canvas>
+  <div class="hero-inner">
+    <div class="hero-words">
+      <h1>Hi, I'm José<br>Oliveira</h1>
+      <p class="role">Telecommunications & Computer Engineer</p>
+    </div>
+    <div class="portrait">
+      <img class="dots" src="{{ '/assets/images/hero/jose-dots.webp' | relative_url }}" alt="José Oliveira smiling, drawn in glowing dots">
+      <img class="photo" src="{{ '/assets/images/hero/jose.webp' | relative_url }}" alt="">
+    </div>
+    <div class="readout" aria-hidden="true">
+      <span class="readout-label">Receiving</span>
+      <span class="byte"></span>
+      <span class="slots"></span>
+    </div>
   </div>
 </section>
 
