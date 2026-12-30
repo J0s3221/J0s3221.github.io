@@ -1,9 +1,22 @@
-# The Certifications section appears by itself once there is an entry here. Newest first.
-# To add one: copy the lines below, remove the "# " in front, and fill them in.
-#
-# - title: "Name of the certificate"
-#   issuer: "Who gave it"
-#   date: 2027-03-15
-#   tags: [Telecom]
-#   document: /assets/documents/my-certificate.pdf    # a PDF, or use link: for a verification page
-#   in_progress: true                                 # only while you're still doing it
+# Sorted by date, newest first. Copy an entry to add one.
+# Proof: link (the issuer's verification page, best) or document (a PDF in assets/documents/).
+# Not finished yet? Use  status: queued  before it starts and  status: receiving  while you're doing it.
+# When you finish: change the date, delete the status line and add the link or document.
+
+- title: "CCNA: Switching, Routing, and Wireless Essentials"
+  issuer: "Cisco Networking Academy, module 2 of 3"
+  date: 2027-02-01
+  tags: [Networks]
+  status: queued
+
+- title: "CCNA: Introduction to Networks"
+  issuer: "Cisco Networking Academy at ISCTE, module 1 of 3"
+  date: 2026-12-21
+  tags: [Networks]
+  link: https://www.netacad.com/recognitions/verify/6c0bed64-e7b0-4a8e-9fb8-cf2b84ead99b
+
+- title: "Path to Telecom Security"
+  issuer: "Women4Cyber, powered by Nokia"
+  date: 2026-01-20
+  tags: [Telecom, Security]
+  document: /assets/documents/path-to-telecom-security.pdf

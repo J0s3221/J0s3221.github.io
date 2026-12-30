@@ -882,7 +882,16 @@ section[id] {
 .log h3 { margin: 0; font-family: var(--font-heading); font-weight: 500; font-size: 1.12rem; line-height: 1.3; }
 .log-proof { justify-self: end; font-family: var(--font-mono); font-size: 0.8rem; white-space: nowrap; }
 .log-proof b { margin-right: 0.3rem; padding: 0.1rem 0.4rem; border-radius: 3px; background: #4E7A5B; color: #FAF8F0; font-weight: 400; }
-.is-receiving .log-proof { color: var(--text-muted); }
+.is-receiving .log-proof, .is-queued .log-proof { color: var(--text-muted); }
+.is-queued .log-proof::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 0.5rem;
+  border: 1.5px solid var(--text-muted);
+  border-radius: 50%;
+}
 .is-receiving .log-proof::before {
   content: "";
   display: inline-block;

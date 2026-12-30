@@ -5,14 +5,14 @@
   <p class="log-intro">Logged like received packets: when it arrived, who sent it, and the proof.</p>
   <ol>
     {% for item in received %}
-    <li{% if item.in_progress %} class="is-receiving"{% endif %}>
+    <li{% if item.status %} class="is-{{ item.status }}"{% endif %}>
       <span class="log-date">{{ item.date | date: "%b %Y" }}</span>
       <div class="log-what">
         <h3>{{ item.title }}</h3>
         <span class="log-from">{{ item.issuer }}</span>
       </div>
       {% include tags.html tags=item.tags %}
-      {% if item.in_progress %}<span class="log-proof">Receiving</span>
+      {% if item.status %}<span class="log-proof">{{ item.status | capitalize }}</span>
       {% elsif item.document %}<a class="log-proof" href="{{ item.document | relative_url }}" aria-label="Certificate for {{ item.title | escape }}, PDF"><b>ACK</b> PDF</a>
       {% elsif item.link %}<a class="log-proof" href="{{ item.link }}" aria-label="Verify {{ item.title | escape }}"><b>ACK</b> Verify</a>
       {% endif %}
